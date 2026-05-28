@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroBook Valo - Laptop Terbang Pertama di Dunia</title>
+    <meta name="description" content="Temukan AeroBook Valo, laptop terbang revolusioner dengan teknologi anti-gravitasi, pelacakan AI pintar, dan kontrol gestur. Pra-pesan sekarang!">
+    <meta name="keywords" content="laptop terbang, flying laptop, aerobook valo, anti-gravitasi, laptop masa depan, teknologi futuristik">
+    <meta name="author" content="AeroSpace Technologies">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AeroBook Valo - Laptop Terbang Pertama di Dunia">
+    <meta property="og:description" content="Masa depan komputasi telah lepas landas. Laptop dengan teknologi hover mandiri dan performa ekstrem.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="main-header">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="brand-logo">
+                <i data-lucide="wind" class="logo-icon"></i>
+                <span>AeroBook <span class="gradient-text">Valo</span></span>
+            </a>
+            <nav class="nav-menu" id="navigation-menu">
+                <a href="#features" class="nav-link">Fitur</a>
+                <a href="#simulator" class="nav-link">Simulator</a>
+                <a href="#specs" class="nav-link">Spesifikasi</a>
+                <a href="#preorder" class="nav-link">Pra-Pesan</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="#preorder" class="btn btn-secondary" id="nav-preorder-btn">Pesan Sekarang</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-toggle" aria-label="Buka Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav" id="mobile-nav-overlay">
+        <button class="close-menu-btn" id="mobile-close" aria-label="Tutup Menu">
+            <i data-lucide="x"></i>
+        </button>
+        <a href="#features" class="mobile-link">Fitur</a>
+        <a href="#simulator" class="mobile-link">Simulator</a>
+        <a href="#specs" class="mobile-link">Spesifikasi</a>
+        <a href="#preorder" class="mobile-link">Pra-Pesan</a>
+        <a href="#preorder" class="btn btn-primary" id="mobile-cta-btn">Pesan Sekarang</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero-section">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge" id="hero-badge">
+                        <i data-lucide="sparkles"></i> <span>Teknologi Generasi Baru</span>
+                    </div>
+                    <h1 class="hero-title" id="main-title">
+                        Komputasi Tanpa Batas.<br>
+                        <span class="gradient-text">Bisa Terbang.</span>
+                    </h1>
+                    <p class="hero-subtitle" id="main-subtitle">
+                        Memperkenalkan <strong>AeroBook Valo</strong>. Laptop pertama di dunia yang dilengkapi dengan micro-stabilizer anti-gravitasi. Bekerja, presentasi, dan berkreasi di mana saja—melayang dengan anggun di depan mata Anda.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#simulator" class="btn btn-primary btn-glow" id="hero-explore-btn">
+                            <i data-lucide="play"></i> Coba Simulator
+                        </a>
+                        <a href="#features" class="btn btn-outline" id="hero-learn-btn"> Pelajari Fitur </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">0.0s</span>
+                            <span class="stat-label">Waktu Lepas Landas</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">2.5m</span>
+                            <span class="stat-label">Tinggi Hover Maksimal</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">48 Jam</span>
+                            <span class="stat-label">Daya Tahan Baterai</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="product-showcase-container">
+                        <div class="glow-ring glow-ring-1"></div>
+                        <div class="glow-ring glow-ring-2"></div>
+                        <!-- We will load the custom generated image here -->
+                        <img src="assets/flying_laptop.png" alt="AeroBook Valo Melayang Futuristik" class="main-product-image" id="main-product-img">
+                        <div class="shadow-element"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features" id="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Teknologi yang Mengangkat Anda</h2>
+                    <p class="section-subtitle">Dirancang dengan presisi kedirgantaraan untuk memberikan pengalaman komputasi yang tak tertandingi.</p>
+                </div>
+                <div class="features-grid">
+                    <!-- Feature 1 -->
+                    <div class="feature-card glass-card" id="feature-hover">
+                        <div class="feature-icon-wrapper cyan-glow">
+                            <i data-lucide="navigation"></i>
+                        </div>
+                        <h3 class="feature-card-title">Auto-Hovering Stabil</h3>
+                        <p class="feature-card-desc">Didukung oleh empat micro-gyroscope antigravitasi yang menjaga laptop tetap seimbang dan diam di udara, bahkan dalam kondisi berangin sedang.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="feature-card glass-card" id="feature-tracking">
+                        <div class="feature-icon-wrapper purple-glow">
+                            <i data-lucide="eye"></i>
+                        </div>
+                        <h3 class="feature-card-title">Pelacakan AI (Follow-Me)</h3>
+                        <p class="feature-card-desc">Kamera sensor kedalaman memindai wajah Anda dan menyesuaikan posisi melayang agar selalu sejajar dengan mata Anda saat Anda berjalan atau bersandar.</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="feature-card glass-card" id="feature-gesture">
+                        <div class="feature-icon-wrapper pink-glow">
+                            <i data-lucide="hand"></i>
+                        </div>
+                        <h3 class="feature-card-title">Kontrol Gestur Udara</h3>
+                        <p class="feature-card-desc">Gunakan gerakan tangan sederhana di udara untuk menggeser slide, menyesuaikan ketinggian laptop, atau memanggilnya kembali ke dok pengisian daya.</p>
+                    </div>
+                    <!-- Feature 4 -->
+                    <div class="feature-card glass-card" id="feature-power">
+                        <div class="feature-icon-wrapper green-glow">
+                            <i data-lucide="zap"></i>
+                        </div>
+                        <h3 class="feature-card-title">Pengisian AeroCharge</h3>
+                        <p class="feature-card-desc">Menggunakan pengisian nirkabel resonansi magnetik jarak jauh. Laptop akan otomatis kembali ke dok pengisi daya saat baterai di bawah 15%.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulator Section (Dynamic & Interactive Widget) -->
+        <section class="simulator-section" id="simulator">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Simulator Pengendali Penerbangan</h2>
+                    <p class="section-subtitle">Rasakan sensasi mengontrol AeroBook Valo langsung dari peramban Anda. Uji mode terbangnya!</p>
+                </div>
+                <div class="simulator-dashboard glass-card">
+                    <!-- Screen Showcase simulator -->
+                    <div class="simulator-view" id="sim-viewport">
+                        <div class="sim-sky">
+                            <div class="cloud cloud-1"></div>
+                            <div class="cloud cloud-2"></div>
+                            <!-- Mini Flying Laptop Mockup -->
+                            <div class="sim-laptop-wrapper" id="sim-laptop">
+                                <div class="sim-laptop-screen">
+                                    <div class="sim-laptop-display">
+                                        <span class="sim-display-text" id="sim-display-text">AERO_OS v1.0</span>
+                                    </div>
+                                </div>
+                                <div class="sim-laptop-base"></div>
+                                <div class="sim-propellers">
+                                    <div class="propeller prop-left"></div>
+                                    <div class="propeller prop-right"></div>
+                                </div>
+                                <div class="sim-energy-beam" id="sim-energy"></div>
+                            </div>
+                            <div class="sim-dock" id="sim-dock"></div>
+                        </div>
+                        
+                        <!-- HUD Overlay -->
+                        <div class="sim-hud">
+                            <div class="hud-item">
+                                <span class="hud-label">ALTITUDE</span>
+                                <span class="hud-val" id="hud-altitude">0.0 m</span>
+                            </div>
+                            <div class="hud-item">
+                                <span class="hud-label">STATUS</span>
+                                <span class="hud-val state-docked" id="hud-status">DOCKED</span>
+                            </div>
+                            <div class="hud-item">
+                                <span class="hud-label">BATTERY</span>
+                                <span class="hud-val" id="hud-battery">100%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Controller Dashboard Controls -->
+                    <div class="simulator-controls">
+                        <h3 class="controls-title"><i data-lucide="sliders"></i> Panel Kontrol AeroControl</h3>
+                        <p class="controls-desc">Aktifkan perintah di bawah ini untuk melihat reaksi AeroBook Valo.</p>
+                        
+                        <div class="control-buttons">
+                            <button class="btn btn-control active" id="btn-dock" data-action="dock">
+                                <i data-lucide="anchor"></i> Landing & Dock
+                            </button>
+                            <button class="btn btn-control" id="btn-hover" data-action="hover">
+                                <i data-lucide="navigation"></i> Aktifkan Hover (1.2m)
+                            </button>
+                            <button class="btn btn-control" id="btn-ascend" data-action="ascend">
+                                <i data-lucide="chevrons-up"></i> Naikkan Maksimal (2.5m)
+                            </button>
+                            <button class="btn btn-control" id="btn-follow" data-action="follow">
+                                <i data-lucide="user"></i> Mode Ikuti Saya (AI)
+                            </button>
+                        </div>
+
+                        <!-- Terminal Output logs -->
+                        <div class="simulator-terminal">
+                            <div class="terminal-header">
+                                <span class="terminal-dot red"></span>
+                                <span class="terminal-dot yellow"></span>
+                                <span class="terminal-dot green"></span>
+                                <span class="terminal-title">AeroBook_Console.log</span>
+                            </div>
+                            <div class="terminal-body" id="terminal-logs">
+                                <p class="log-line">[SYSTEM] AeroBook Valo terhubung pada Dok Pengisi Daya.</p>
+                                <p class="log-line">[SYSTEM] Baterai terisi penuh (100%). Menunggu instruksi pilot...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Specs Section (Dynamic Switcher) -->
+        <section class="specs-section" id="specs">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Spesifikasi Kelas Dirgantara</h2>
+                    <p class="section-subtitle">Didesain dengan komponen premium untuk performa kerja ekstrem dan efisiensi terbang maksimal.</p>
+                </div>
+                
+                <div class="specs-toggle-container">
+                    <button class="btn btn-toggle active" id="spec-btn-standard" data-model="standard">AeroBook Valo</button>
+                    <button class="btn btn-toggle" id="spec-btn-pro" data-model="pro">AeroBook Valo Pro Max</button>
+                </div>
+
+                <div class="specs-display glass-card" id="specs-card">
+                    <div class="specs-image-side">
+                        <img src="assets/flying_laptop.png" alt="AeroBook Detail" class="specs-detail-image">
+                    </div>
+                    <div class="specs-table-side">
+                        <h3 class="specs-model-title" id="spec-model-name">AeroBook Valo Standard</h3>
+                        <p class="specs-model-desc" id="spec-model-description">Ideal untuk profesional kreatif, pengembang, dan penulis yang mendambakan mobilitas melayang tanpa batas.</p>
+                        
+                        <div class="specs-table">
+                            <div class="specs-row">
+                                <div class="specs-cell-label"><i data-lucide="cpu"></i> Prosesor</div>
+                                <div class="specs-cell-value" id="spec-cpu">Aero X-1 Nano Octa-Core</div>
+                            </div>
+                            <div class="specs-row">
+                                <div class="specs-cell-label"><i data-lucide="layers"></i> Memori (RAM)</div>
+                                <div class="specs-cell-value" id="spec-ram">16 GB Unified LPDDR6</div>
+                            </div>
+                            <div class="specs-row">
+                                <div class="specs-cell-label"><i data-lucide="hard-drive"></i> Penyimpanan</div>
+                                <div class="specs-cell-value" id="spec-storage">512 GB PCIe 5.0 NVMe SSD</div>
+                            </div>
+                            <div class="specs-row">
+                                <div class="specs-cell-label"><i data-lucide="wind"></i> Motor Penggerak</div>
+                                <div class="specs-cell-value" id="spec-thruster">Micro-Thruster Elektro-Magnetik Gen 2</div>
+                            </div>
+                            <div class="specs-row">
+                                <div class="specs-cell-label"><i data-lucide="battery-charging"></i> Waktu Terbang</div>
+                                <div class="specs-cell-value" id="spec-flight-time">Hingga 8 Jam Terbang Kontinu / 48 Jam di Meja</div>
+                            </div>
+                            <div class="specs-row">
+                                <div class="specs-cell-label"><i data-lucide="tag"></i> Harga Estimasi</div>
+                                <div class="specs-cell-value highlight-value" id="spec-price">Rp 28.500.000,-</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter / Pre-order Section -->
+        <section class="preorder-section" id="preorder">
+            <div class="preorder-bg-glow"></div>
+            <div class="container">
+                <div class="preorder-container glass-card">
+                    <div class="preorder-content">
+                        <h2 class="preorder-title">Miliki Masa Depan Komputasi Pertama</h2>
+                        <p class="preorder-desc">Pra-pesan sekarang untuk mendapatkan prioritas pengiriman batch pertama pada Q4 2026, bonus Dok Pengisian Nirkabel Magnetik Senilai Rp 3.500.000, dan garansi global 2 tahun.</p>
+                        
+                        <div class="benefits-list">
+                            <div class="benefit-item">
+                                <i data-lucide="check-circle-2" class="benefit-icon"></i>
+                                <span>Prioritas Pengiriman Batch 1 (Q4 2026)</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i data-lucide="check-circle-2" class="benefit-icon"></i>
+                                <span>Gratis AeroDock Magnetic Pro</span>
+                            </div>
+                            <div class="benefit-item">
+                                <i data-lucide="check-circle-2" class="benefit-icon"></i>
+                                <span>Garansi Kerusakan Mesin Terbang 2 Tahun</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="preorder-form-container">
+                        <form class="preorder-form" id="subscribe-form">
+                            <h3 class="form-title">Daftar Minat & Pra-Pesan</h3>
+                            <p class="form-subtitle">Kami akan menghubungi Anda untuk mengonfirmasi spesifikasi dan metode pembayaran.</p>
+                            
+                            <div class="form-group">
+                                <label for="form-name">Nama Lengkap</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="user" class="input-icon"></i>
+                                    <input type="text" id="form-name" placeholder="Masukkan nama Anda" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-email">Alamat Email</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="mail" class="input-icon"></i>
+                                    <input type="email" id="form-email" placeholder="nama@email.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-model">Model Pilihan</label>
+                                <div class="input-wrapper">
+                                    <i data-lucide="laptop" class="input-icon"></i>
+                                    <select id="form-model">
+                                        <option value="standard">AeroBook Valo Standard - Rp 28,5 Juta</option>
+                                        <option value="pro">AeroBook Valo Pro Max - Rp 42,9 Juta</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block btn-glow" id="submit-btn">
+                                <i data-lucide="send"></i> Amankan Slot Pra-Pesan
+                            </button>
+                        </form>
+
+                        <!-- Success Overlay state -->
+                        <div class="form-success-state" id="form-success" style="display: none;">
+                            <div class="success-icon-wrapper">
+                                <i data-lucide="rocket" class="success-icon"></i>
+                            </div>
+                            <h3 class="success-title">Pra-Pesan Berhasil Terdaftar!</h3>
+                            <p class="success-desc">Terima kasih atas antusiasme Anda. Email konfirmasi antrean prioritas telah dikirimkan ke <strong id="success-email-placeholder">email@anda.com</strong>.</p>
+                            <button class="btn btn-outline btn-block" id="btn-reset-form">Daftarkan Email Lain</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i data-lucide="wind" class="logo-icon"></i>
+                    <span>AeroBook <span class="gradient-text">Valo</span></span>
+                </a>
+                <p class="footer-desc">Mengubah batas antara teknologi kedirgantaraan dan komputasi personal sejak 2024.</p>
+            </div>
+            
+            <div class="footer-links-group">
+                <div class="footer-column">
+                    <h4>Produk</h4>
+                    <a href="#features">Fitur Utama</a>
+                    <a href="#simulator">Simulator</a>
+                    <a href="#specs">Spesifikasi</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Perusahaan</h4>
+                    <a href="#">Tentang Kami</a>
+                    <a href="#">Teknologi Aero</a>
+                    <a href="#">Karir <span class="badge-mini">We're hiring!</span></a>
+                </div>
+                <div class="footer-column">
+                    <h4>Bantuan</h4>
+                    <a href="#">Hubungi Kami</a>
+                    <a href="#">FAQ Penerbangan</a>
+                    <a href="#">Kebijakan Privasi</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 AeroSpace Technologies Inc. Hak cipta dilindungi undang-undang. Dimodelkan khusus untuk masa depan.</p>
+            <div class="social-icons">
+                <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                <a href="#" aria-label="Youtube"><i data-lucide="youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
